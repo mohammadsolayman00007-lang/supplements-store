@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "title": "How to Choose the Right Creatine for Your Goals",
+    "subtitle": "Strength and Power",
+    "date": "12th October 2026",
+    "imageUrl": "/blog-1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Whey vs Isolate: Which Protein Fits You Best",
+    "subtitle": "Recovery Guide",
+    "date": "28th October 2026",
+    "imageUrl": "/blog-2.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Pre-Workout Basics: What to Know Before You Start",
+    "subtitle": "Energy and Focus",
+    "date": "5th November 2026",
+    "imageUrl": "/blog-3.jpg"
+  }
+  
+]

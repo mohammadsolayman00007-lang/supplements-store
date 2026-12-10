@@ -1,0 +1,139 @@
+[
+  {
+    "id": 1,
+    "name": "Creatine Monohydrate - Optimum Nutrition",
+    "category": "creatine",
+    "description": "Micronized creatine for strength and power.",
+    "price": 29.99,
+    "oldPrice": 36.99,
+    "image": "/cr-1.jpg",
+    "color": "green",
+    "rating": 4.8,
+    "author": "admin"
+  },
+  {
+    "id": 2,
+    "name": "Creatine Monohydrate 300g",
+    "category": "creatine",
+    "description": "Pure creatine monohydrate for muscle performance.",
+    "price": 24.99,
+    "image": "/cr-2.jpg",
+    "color": "black",
+    "rating": 4.5
+  },
+  {
+    "id": 3,
+    "name": "Creatine Gold Edition",
+    "category": "creatine",
+    "description": "Premium creatine for serious lifters.",
+    "price": 34.99,
+    "oldPrice": 42.99,
+    "image": "/cr-3.jpg",
+    "color": "gold",
+    "rating": 4.4
+  },
+  {
+    "id": 4,
+    "name": "Creatine Monohydrate platinum",
+    "category": "creatine",
+    "description": "Unflavored creatine for daily use.",
+    "price": 27.99,
+    "image": "/cr-4.jpg",
+    "color": "black",
+    "rating": 4.3
+  },
+  {
+    "id": 5,
+    "name": "Gold Standard Whey Protein",
+    "category": "protein",
+    "description": "Whey protein for muscle recovery and growth.",
+    "price": 59.99,
+    "oldPrice": 72.99,
+    "image": "/whey-1.jpg",
+    "color": "black",
+    "rating": 4.8
+  },
+  {
+    "id": 6,
+    "name": "100% Pure Whey",
+    "category": "protein",
+    "description": "Clean whey protein with fast absorption.",
+    "price": 49.99,
+    "image": "/whey-2.jpg",
+    "color": "white",
+    "rating": 4.3
+  },
+  {
+    "id": 7,
+    "name": "ISO100 Hydrolyzed Whey Isolate - Vanilla",
+    "category": "protein",
+    "description": "Fast-digesting whey isolate with low carbs.",
+    "price": 64.99,
+    "oldPrice": 79.99,
+    "image": "/iso-1.jpg",
+    "color": "white",
+    "rating": 4.7
+  },
+  {
+    "id": 8,
+    "name": "ISO100 Hydrolyzed Whey Isolate - Chocolate",
+    "category": "protein",
+    "description": "Whey isolate in rich chocolate flavor.",
+    "price": 64.99,
+    "image": "/iso-2.jpg",
+    "color": "blue",
+    "rating": 4.7
+  },
+  {
+    "id": 9,
+    "name": "C4 Sport Pre-Workout",
+    "category": "pre-workout",
+    "description": "Energy and focus before training.",
+    "price": 32.99,
+    "oldPrice": 39.99,
+    "image": "/pre-1.jpg",
+    "color": "yellow",
+    "rating": 4.4
+  },
+  {
+    "id": 10,
+    "name": "Pre-Workout Explosive Energy",
+    "category": "pre-workout",
+    "description": "High-intensity pre-workout formula.",
+    "price": 34.99,
+    "image": "/pre-2.jpg",
+    "color": "black",
+    "rating": 4.2
+  },
+  {
+    "id": 11,
+    "name": "Omega-3 Fish Oil",
+    "category": "vitamins",
+    "description": "Omega-3 for heart and joint health.",
+    "price": 18.99,
+    "image": "/now-1.jpg",
+    "color": "orange",
+    "rating": 4.6
+  },
+  {
+    "id": 12,
+    "name": "Magnesium Glycinate",
+    "category": "vitamins",
+    "description": "Magnesium to support muscle recovery and sleep.",
+    "price": 16.99,
+    "oldPrice": 21.99,
+    "image": "/now-2.jpg",
+    "color": "orange",
+    "rating": 4.5
+  },
+  {
+    "id": 13,
+    "name": "Vitamin Supplement",
+    "category": "vitamins",
+    "description": "Daily supplement to support overall health.",
+    "price": 14.99,
+    "image": "/now-3.jpg",
+    "color": "orange",
+    "rating": 4.3
+  }
+]
