@@ -1,9 +1,9 @@
 import { useState } from "react";
 
 const info = [
-  { id: 1, icon: "ri-map-pin-2-fill", title: "Address", text: "Your City, Your Country" },
-  { id: 2, icon: "ri-mail-fill", title: "Email", text: "support@yourstore.com" },
-  { id: 3, icon: "ri-phone-fill", title: "Phone", text: "+000 000 0000" },
+  { id: 1, icon: "ri-map-pin-2-fill", title: "Address", text: "Damascus, Syria" },
+  { id: 2, icon: "ri-mail-fill", title: "Email", text: "mohammad.solayman007@gmail.com" },
+  
 ];
 
 const Contact = () => {

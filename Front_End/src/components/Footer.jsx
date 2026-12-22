@@ -16,16 +16,13 @@ const Footer = () => {
           <h4>CONTACT INFO</h4>
           <p>
             <span><i className="ri-map-pin-2-fill"></i></span>
-            Syria , Damascuse
+            Damascus, Syria
           </p>
           <p>
             <span><i className="ri-mail-fill"></i></span>
-            mohammad.solayman00007@gmail.com
+            mohammad.solayman007@gmail.com
           </p>
-          <p>
-            <span><i className="ri-phone-fill"></i></span>
-            +000 000 0000
-          </p>
+        
         </div>
 
         <div className="footer__col">
