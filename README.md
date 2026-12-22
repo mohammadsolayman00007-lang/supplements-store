@@ -1,5 +1,7 @@
 # Supplements Store
 
+Live demo: https://supplements-store-nu.vercel.app
+
 A full-stack MERN e-commerce website for nutritional supplements, with a black and yellow theme, user accounts, a shopping cart, orders and an admin dashboard.
 
 ## Features
