@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Navigate } from "react-router-dom";
 import toast from "react-hot-toast";
 
-const API_URL = "http://localhost:5000/api/products";
+const API_URL = import.meta.env.VITE_API_URL + "/api/products";
 
 const emptyForm = {
   name: "",
@@ -30,7 +30,7 @@ const Admin = () => {
     setProducts(data);
   };
    const fetchOrders = async () => {
-       const res = await fetch("http://localhost:5000/api/orders", {
+       const res = await fetch(import.meta.env.VITE_API_URL + "/api/orders", {
          headers: { Authorization: `Bearer ${token}` },
        });
        const data = await res.json();

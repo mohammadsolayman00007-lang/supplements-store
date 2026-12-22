@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import ProductCard from "../Home/ProductCard.jsx";
 
-const API_URL = "http://localhost:5000/api/products";
+const API_URL = import.meta.env.VITE_API_URL + "/api/products";
 
 const Search = () => {
   const [products, setProducts] = useState([]);
